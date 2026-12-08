@@ -137,14 +137,15 @@
     {
       "id": "nacos.monitor",
       "kind": "quickjs",
+      "category": "middleware",
       "name": "Nacos 监控",
-      "summary": "Nacos 服务实例健康与上下线提醒（只读）",
-      "version": "1.0.0",
+      "summary": "服务实例健康与上下线提醒（默认只读，可显式开启上下线操作）",
+      "version": "1.1.1",
       "apiVersion": 1,
       "minAppVersion": "0.1.0",
-      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/plugins-v1/nacos.monitor-1.0.0.zip",
-      "sha256": "ee43255bc88f9a4739a60f5ed9c9c413d31bac9216a9bad178893e5d479c9fff",
-      "size": 7668,
+      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/nacos.monitor-v1.1.1/nacos.monitor-1.1.1.zip",
+      "sha256": "8e080bf6f0e0d74df3285da2bf6a0cdcdafde0fb539a8fa18b436315a73fa028",
+      "size": 11597,
       "permissions": {
         "http": {
           "hosts": [
@@ -152,7 +153,8 @@
           ],
           "methods": [
             "GET",
-            "POST"
+            "POST",
+            "PUT"
           ]
         }
       }
