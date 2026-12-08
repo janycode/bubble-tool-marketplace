@@ -7,12 +7,12 @@
       "kind": "declarative",
       "name": "DeepSeek 余额",
       "summary": "DeepSeek 账户余额低于阈值时提醒（GET /user/balance）",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "apiVersion": 1,
       "minAppVersion": "0.1.0",
-      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/plugins-v1/ai.deepseek-balance-1.0.0.zip",
-      "sha256": "510066d1fb85e811de47f332e23e6bec33ec8c856dedff7d790ee2ac3038152b",
-      "size": 2396,
+      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/ai.deepseek-balance-v1.0.1/ai.deepseek-balance-1.0.1.zip",
+      "sha256": "8444c60e835a47549f88aa9ab39303453d77203dd5d9df80c45d816c7173b1a5",
+      "size": 2983,
       "permissions": {
         "http": {
           "hosts": [
@@ -73,12 +73,12 @@
       "kind": "declarative",
       "name": "OpenRouter 用量",
       "summary": "OpenRouter API Key 本月花费超过阈值时提醒（GET /api/v1/key）",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "apiVersion": 1,
       "minAppVersion": "0.1.0",
-      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/plugins-v1/ai.openrouter-usage-1.0.0.zip",
-      "sha256": "d0431a62f26d85d888dff20fed119b5621d8cec622b4ef3c42387d0824a21dfb",
-      "size": 2751,
+      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/ai.openrouter-usage-v1.0.1/ai.openrouter-usage-1.0.1.zip",
+      "sha256": "2096a6e93e4146da0da2509134c3df7dbbe6ed5ce0065f289f21676138c0b406",
+      "size": 3426,
       "permissions": {
         "http": {
           "hosts": [
@@ -117,12 +117,12 @@
       "kind": "quickjs",
       "name": "Jenkins 构建监控",
       "summary": "Jenkins 构建开始/结束、失败与 commit 提醒；Folder/MultiBranch 递归发现",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "apiVersion": 1,
       "minAppVersion": "0.1.0",
-      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/plugins-v1/jenkins.monitor-1.0.0.zip",
-      "sha256": "205b1436cb74633a4e8f68210fcc5c4b2a0dc602d315e0d37e0d365e195fd3fb",
-      "size": 11700,
+      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/jenkins.monitor-v1.0.1/jenkins.monitor-1.0.1.zip",
+      "sha256": "e2c8b909fe5d28554c2983b4256469c71da89370905c0383d6cffa241106d7c8",
+      "size": 12190,
       "permissions": {
         "http": {
           "hosts": [
@@ -164,12 +164,12 @@
       "kind": "declarative",
       "name": "天气（Open-Meteo）",
       "summary": "Open-Meteo 免 Key 天气：手动城市，天气现象变化与高低温阈值提醒",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "apiVersion": 1,
       "minAppVersion": "0.1.0",
-      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/plugins-v1/official.weather-open-meteo-1.0.0.zip",
-      "sha256": "01e678fb36921c26b86d2d292c51e17b9cfaa81468a855b964c2d6cc5b45787c",
-      "size": 2477,
+      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/official.weather-open-meteo-v1.0.1/official.weather-open-meteo-1.0.1.zip",
+      "sha256": "e120c4a2e41f1dfac8f2630bba37411fc35f6606aed0e6b89399cd89702d3bee",
+      "size": 3498,
       "permissions": {
         "http": {
           "hosts": [
@@ -210,12 +210,12 @@
       "kind": "declarative",
       "name": "天气（和风天气 · Key）",
       "summary": "和风天气 Key 版：GeoAPI 城市解析、实时天气与气象预警",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "apiVersion": 1,
       "minAppVersion": "0.1.0",
-      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/plugins-v1/official.weather-qweather-1.0.0.zip",
-      "sha256": "ed81c63902223dce6d8e1bd748a6f977e778af2f3bfb44ebbce8c40dbecc018e",
-      "size": 2794,
+      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/official.weather-qweather-v1.0.1/official.weather-qweather-1.0.1.zip",
+      "sha256": "bbf8e0ca18b401b17f7d3f47f6c685d0ceab46702c6cc984640f02af8187e389",
+      "size": 3831,
       "permissions": {
         "http": {
           "hosts": [
