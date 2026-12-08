@@ -250,6 +250,98 @@
           ]
         }
       }
+    },
+    {
+      "id": "ai.codex-usage",
+      "kind": "declarative",
+      "category": "ai-balance",
+      "name": "Codex 用量",
+      "summary": "ChatGPT Codex 订阅额度使用率超阈值时紧急提醒（GET /backend-api/wham/usage）",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minAppVersion": "0.1.0",
+      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/ai.codex-usage-v1.0.0/ai.codex-usage-1.0.0.zip",
+      "sha256": "dae90f372f43206186bcbc9c821a6476a76fe73ece47566a7635f267f8913f39",
+      "size": 2699,
+      "permissions": {
+        "http": {
+          "hosts": [
+          "chatgpt.com"
+          ],
+          "methods": [
+          "GET"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ai.doubao-quota",
+      "kind": "declarative",
+      "category": "ai-balance",
+      "name": "豆包额度",
+      "summary": "豆包会员额度使用率超阈值时紧急提醒（POST 会员额度汇总）",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minAppVersion": "0.1.0",
+      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/ai.doubao-quota-v1.0.0/ai.doubao-quota-1.0.0.zip",
+      "sha256": "0114ddd500583f9ccceee7d871b932cb1d97c3b4b866c1bdf5040306bdfbc1a4",
+      "size": 2638,
+      "permissions": {
+        "http": {
+          "hosts": [
+          "www.doubao.com"
+          ],
+          "methods": [
+          "POST"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ai.glm-quota",
+      "kind": "declarative",
+      "category": "ai-balance",
+      "name": "GLM 额度",
+      "summary": "智谱 GLM Coding Plan 额度使用率超阈值时紧急提醒（GET /api/monitor/usage/quota/limit）",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minAppVersion": "0.1.0",
+      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/ai.glm-quota-v1.0.0/ai.glm-quota-1.0.0.zip",
+      "sha256": "f75a408ba239b9391ff744046ed9dd0e894d6c521d5e070f0b7665e5bd551d56",
+      "size": 2808,
+      "permissions": {
+        "http": {
+          "hosts": [
+          "open.bigmodel.cn"
+          ],
+          "methods": [
+          "GET"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ai.workbuddy-quota",
+      "kind": "declarative",
+      "category": "ai-balance",
+      "name": "WorkBuddy 额度",
+      "summary": "WorkBuddy 资源包剩余容量低于阈值时紧急提醒（POST get-user-resource-summary）",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "minAppVersion": "0.1.0",
+      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/ai.workbuddy-quota-v1.0.0/ai.workbuddy-quota-1.0.0.zip",
+      "sha256": "6b0f91d2dddcbf54ebfee8b0b565ccd81b139b6665abda27d877a7d186e0d9b7",
+      "size": 2992,
+      "permissions": {
+        "http": {
+          "hosts": [
+          "www.codebuddy.cn"
+          ],
+          "methods": [
+          "POST"
+          ]
+        }
+      }
     }
   ]
 }
