@@ -1,347 +1,348 @@
 {
-  "schema": 1,
-  "generatedAt": "2026-12-02T06:12:26Z",
-  "plugins": [
-    {
-      "id": "ai.deepseek-balance",
-      "kind": "declarative",
-      "name": "DeepSeek 余额",
-      "summary": "DeepSeek 账户余额低于阈值时提醒（GET /user/balance）",
-      "version": "1.0.1",
-      "apiVersion": 1,
-      "minAppVersion": "0.1.0",
-      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/ai.deepseek-balance-v1.0.1/ai.deepseek-balance-1.0.1.zip",
-      "sha256": "8444c60e835a47549f88aa9ab39303453d77203dd5d9df80c45d816c7173b1a5",
-      "size": 2983,
-      "permissions": {
-        "http": {
-          "hosts": [
-            "api.deepseek.com"
-          ],
-          "methods": [
-            "GET"
-          ]
-        }
-      }
-    },
-    {
-      "id": "ai.moonshot-balance",
-      "kind": "declarative",
-      "name": "Moonshot / Kimi 余额",
-      "summary": "Moonshot（Kimi）可用余额低于阈值时提醒（GET /v1/users/me/balance）",
-      "version": "1.0.0",
-      "apiVersion": 1,
-      "minAppVersion": "0.1.0",
-      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/plugins-v1/ai.moonshot-balance-1.0.0.zip",
-      "sha256": "6069b53478922765efee0c7cf26363229a9e8bb57cc179384e2f30fc9222e1d5",
-      "size": 2461,
-      "permissions": {
-        "http": {
-          "hosts": [
-            "api.moonshot.cn"
-          ],
-          "methods": [
-            "GET"
-          ]
-        }
-      }
-    },
-    {
-      "id": "ai.openai-usage",
-      "kind": "declarative",
-      "name": "OpenAI 组织用量",
-      "summary": "OpenAI 组织近 30 天花费超过阈值时提醒（GET /v1/organization/costs，需要 Admin Key）",
-      "version": "1.0.0",
-      "apiVersion": 1,
-      "minAppVersion": "0.1.0",
-      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/plugins-v1/ai.openai-usage-1.0.0.zip",
-      "sha256": "ec29724f57f7f98365c02750e68182e834c0ceb64b9594a9d49083373875126a",
-      "size": 3085,
-      "permissions": {
-        "http": {
-          "hosts": [
-            "api.openai.com"
-          ],
-          "methods": [
-            "GET"
-          ]
-        }
-      }
-    },
-    {
-      "id": "ai.openrouter-usage",
-      "kind": "declarative",
-      "name": "OpenRouter 用量",
-      "summary": "OpenRouter API Key 本月花费超过阈值时提醒（GET /api/v1/key）",
-      "version": "1.0.1",
-      "apiVersion": 1,
-      "minAppVersion": "0.1.0",
-      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/ai.openrouter-usage-v1.0.1/ai.openrouter-usage-1.0.1.zip",
-      "sha256": "2096a6e93e4146da0da2509134c3df7dbbe6ed5ce0065f289f21676138c0b406",
-      "size": 3426,
-      "permissions": {
-        "http": {
-          "hosts": [
-            "openrouter.ai"
-          ],
-          "methods": [
-            "GET"
-          ]
-        }
-      }
-    },
-    {
-      "id": "ai.siliconflow-balance",
-      "kind": "declarative",
-      "name": "硅基流动余额",
-      "summary": "硅基流动账户总余额低于阈值时提醒（GET /v1/user/info）",
-      "version": "1.0.0",
-      "apiVersion": 1,
-      "minAppVersion": "0.1.0",
-      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/plugins-v1/ai.siliconflow-balance-1.0.0.zip",
-      "sha256": "cbb1b3a76c0bf37bfbf2b7faf6c83ad0fe60d1f4a3b9d22c0428a05d9c0e5672",
-      "size": 2434,
-      "permissions": {
-        "http": {
-          "hosts": [
-            "api.siliconflow.cn"
-          ],
-          "methods": [
-            "GET"
-          ]
-        }
-      }
-    },
-    {
-      "id": "jenkins.monitor",
-      "kind": "quickjs",
-      "name": "Jenkins 构建监控",
-      "summary": "Jenkins 构建开始/结束、失败与 commit 提醒；Folder/MultiBranch 递归发现",
-      "version": "1.0.1",
-      "apiVersion": 1,
-      "minAppVersion": "0.1.0",
-      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/jenkins.monitor-v1.0.1/jenkins.monitor-1.0.1.zip",
-      "sha256": "e2c8b909fe5d28554c2983b4256469c71da89370905c0383d6cffa241106d7c8",
-      "size": 12190,
-      "permissions": {
-        "http": {
-          "hosts": [
-            "{{config.server}}"
-          ],
-          "methods": [
-            "GET"
-          ]
-        }
-      }
-    },
-    {
-      "id": "nacos.monitor",
-      "kind": "quickjs",
-      "category": "middleware",
-      "name": "Nacos 监控",
-      "summary": "服务实例健康与上下线提醒（默认只读，可显式开启上下线操作）",
-      "version": "1.1.1",
-      "apiVersion": 1,
-      "minAppVersion": "0.1.0",
-      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/nacos.monitor-v1.1.1/nacos.monitor-1.1.1.zip",
-      "sha256": "8e080bf6f0e0d74df3285da2bf6a0cdcdafde0fb539a8fa18b436315a73fa028",
-      "size": 11597,
-      "permissions": {
-        "http": {
-          "hosts": [
-            "{{config.server}}"
-          ],
-          "methods": [
-            "GET",
-            "POST",
-            "PUT"
-          ]
-        }
-      }
-    },
-    {
-      "id": "official.weather-open-meteo",
-      "kind": "declarative",
-      "name": "天气（Open-Meteo）",
-      "summary": "Open-Meteo 免 Key 天气：手动城市，天气现象变化与高低温阈值提醒",
-      "version": "1.0.1",
-      "apiVersion": 1,
-      "minAppVersion": "0.1.0",
-      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/official.weather-open-meteo-v1.0.1/official.weather-open-meteo-1.0.1.zip",
-      "sha256": "e120c4a2e41f1dfac8f2630bba37411fc35f6606aed0e6b89399cd89702d3bee",
-      "size": 3498,
-      "permissions": {
-        "http": {
-          "hosts": [
-            "geocoding-api.open-meteo.com",
-            "api.open-meteo.com"
-          ],
-          "methods": [
-            "GET"
-          ]
-        }
-      }
-    },
-    {
-      "id": "official.weather-open-meteo-auto",
-      "kind": "declarative",
-      "name": "天气（Open-Meteo · 自动定位）",
-      "summary": "Open-Meteo 免 Key 天气：ipwho.is 自动定位，天气现象变化与高低温阈值提醒",
-      "version": "1.0.0",
-      "apiVersion": 1,
-      "minAppVersion": "0.1.0",
-      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/plugins-v1/official.weather-open-meteo-auto-1.0.0.zip",
-      "sha256": "66fafc3ed252de4fd0f12bbe96de331de5e414e9797c31f480331f9b0c5cd104",
-      "size": 2289,
-      "permissions": {
-        "http": {
-          "hosts": [
-            "ipwho.is",
-            "api.open-meteo.com"
-          ],
-          "methods": [
-            "GET"
-          ]
-        }
-      }
-    },
-    {
-      "id": "official.weather-qweather",
-      "kind": "declarative",
-      "name": "天气（和风天气 · Key）",
-      "summary": "和风天气 Key 版：GeoAPI 城市解析、实时天气与气象预警",
-      "version": "1.0.1",
-      "apiVersion": 1,
-      "minAppVersion": "0.1.0",
-      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/official.weather-qweather-v1.0.1/official.weather-qweather-1.0.1.zip",
-      "sha256": "bbf8e0ca18b401b17f7d3f47f6c685d0ceab46702c6cc984640f02af8187e389",
-      "size": 3831,
-      "permissions": {
-        "http": {
-          "hosts": [
-            "geoapi.qweather.com",
-            "devapi.qweather.com"
-          ],
-          "methods": [
-            "GET"
-          ]
-        }
-      }
-    },
-    {
-      "id": "official.weather-qweather-auto",
-      "kind": "declarative",
-      "name": "天气（和风天气 · Key · 自动定位）",
-      "summary": "和风天气 Key 版 + ipwho.is 自动定位：实时天气与气象预警",
-      "version": "1.0.0",
-      "apiVersion": 1,
-      "minAppVersion": "0.1.0",
-      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/plugins-v1/official.weather-qweather-auto-1.0.0.zip",
-      "sha256": "debc94e9c9703a98e36e71ff0bee9f5511e8abde6db7f0b47dbb680695441c57",
-      "size": 2673,
-      "permissions": {
-        "http": {
-          "hosts": [
-            "ipwho.is",
-            "devapi.qweather.com"
-          ],
-          "methods": [
-            "GET"
-          ]
-        }
-      }
-    },
-    {
-      "id": "ai.codex-usage",
-      "kind": "declarative",
-      "category": "ai-balance",
-      "name": "Codex 用量",
-      "summary": "ChatGPT Codex 订阅额度使用率超阈值时紧急提醒（GET /backend-api/wham/usage）",
-      "version": "1.0.0",
-      "apiVersion": 1,
-      "minAppVersion": "0.1.0",
-      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/ai.codex-usage-v1.0.0/ai.codex-usage-1.0.0.zip",
-      "sha256": "dae90f372f43206186bcbc9c821a6476a76fe73ece47566a7635f267f8913f39",
-      "size": 2699,
-      "permissions": {
-        "http": {
-          "hosts": [
-          "chatgpt.com"
-          ],
-          "methods": [
-          "GET"
-          ]
-        }
-      }
-    },
-    {
-      "id": "ai.doubao-quota",
-      "kind": "declarative",
-      "category": "ai-balance",
-      "name": "豆包额度",
-      "summary": "豆包会员额度使用率超阈值时紧急提醒（POST 会员额度汇总）",
-      "version": "1.0.0",
-      "apiVersion": 1,
-      "minAppVersion": "0.1.0",
-      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/ai.doubao-quota-v1.0.0/ai.doubao-quota-1.0.0.zip",
-      "sha256": "0114ddd500583f9ccceee7d871b932cb1d97c3b4b866c1bdf5040306bdfbc1a4",
-      "size": 2638,
-      "permissions": {
-        "http": {
-          "hosts": [
-          "www.doubao.com"
-          ],
-          "methods": [
-          "POST"
-          ]
-        }
-      }
-    },
-    {
-      "id": "ai.glm-quota",
-      "kind": "declarative",
-      "category": "ai-balance",
-      "name": "GLM 额度",
-      "summary": "智谱 GLM Coding Plan 额度使用率超阈值时紧急提醒（GET /api/monitor/usage/quota/limit）",
-      "version": "1.0.0",
-      "apiVersion": 1,
-      "minAppVersion": "0.1.0",
-      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/ai.glm-quota-v1.0.0/ai.glm-quota-1.0.0.zip",
-      "sha256": "f75a408ba239b9391ff744046ed9dd0e894d6c521d5e070f0b7665e5bd551d56",
-      "size": 2808,
-      "permissions": {
-        "http": {
-          "hosts": [
-          "open.bigmodel.cn"
-          ],
-          "methods": [
-          "GET"
-          ]
-        }
-      }
-    },
-    {
-      "id": "ai.workbuddy-quota",
-      "kind": "declarative",
-      "category": "ai-balance",
-      "name": "WorkBuddy 额度",
-      "summary": "WorkBuddy 资源包剩余容量低于阈值时紧急提醒（POST get-user-resource-summary）",
-      "version": "1.0.0",
-      "apiVersion": 1,
-      "minAppVersion": "0.1.0",
-      "zip": "https://github.com/janycode/bubble-tool-marketplace/releases/download/ai.workbuddy-quota-v1.0.0/ai.workbuddy-quota-1.0.0.zip",
-      "sha256": "6b0f91d2dddcbf54ebfee8b0b565ccd81b139b6665abda27d877a7d186e0d9b7",
-      "size": 2992,
-      "permissions": {
-        "http": {
-          "hosts": [
-          "www.codebuddy.cn"
-          ],
-          "methods": [
-          "POST"
-          ]
-        }
-      }
-    }
-  ]
+    "schema":  1,
+    "generatedAt":  "2026-12-02T06:12:26Z",
+    "plugins":  [
+                    {
+                        "id":  "ai.deepseek-balance",
+                        "kind":  "declarative",
+                        "name":  "DeepSeek 余额",
+                        "summary":  "DeepSeek 账户余额低于阈值时提醒（GET /user/balance）",
+                        "version":  "1.0.1",
+                        "apiVersion":  1,
+                        "minAppVersion":  "0.1.0",
+                        "zip":  "https://github.com/janycode/bubble-tool-marketplace/releases/download/ai.deepseek-balance-v1.0.1/ai.deepseek-balance-1.0.1.zip",
+                        "sha256":  "8444c60e835a47549f88aa9ab39303453d77203dd5d9df80c45d816c7173b1a5",
+                        "size":  2983,
+                        "permissions":  {
+                                            "http":  {
+                                                         "hosts":  [
+                                                                       "api.deepseek.com"
+                                                                   ],
+                                                         "methods":  [
+                                                                         "GET"
+                                                                     ]
+                                                     }
+                                        }
+                    },
+                    {
+                        "id":  "ai.moonshot-balance",
+                        "kind":  "declarative",
+                        "name":  "Moonshot / Kimi 余额",
+                        "summary":  "Moonshot（Kimi）可用余额低于阈值时提醒（GET /v1/users/me/balance）",
+                        "version":  "1.0.0",
+                        "apiVersion":  1,
+                        "minAppVersion":  "0.1.0",
+                        "zip":  "https://github.com/janycode/bubble-tool-marketplace/releases/download/plugins-v1/ai.moonshot-balance-1.0.0.zip",
+                        "sha256":  "6069b53478922765efee0c7cf26363229a9e8bb57cc179384e2f30fc9222e1d5",
+                        "size":  2461,
+                        "permissions":  {
+                                            "http":  {
+                                                         "hosts":  [
+                                                                       "api.moonshot.cn"
+                                                                   ],
+                                                         "methods":  [
+                                                                         "GET"
+                                                                     ]
+                                                     }
+                                        }
+                    },
+                    {
+                        "id":  "ai.openai-usage",
+                        "kind":  "declarative",
+                        "name":  "OpenAI 组织用量",
+                        "summary":  "OpenAI 组织近 30 天花费超过阈值时提醒（GET /v1/organization/costs，需要 Admin Key）",
+                        "version":  "1.0.0",
+                        "apiVersion":  1,
+                        "minAppVersion":  "0.1.0",
+                        "zip":  "https://github.com/janycode/bubble-tool-marketplace/releases/download/plugins-v1/ai.openai-usage-1.0.0.zip",
+                        "sha256":  "ec29724f57f7f98365c02750e68182e834c0ceb64b9594a9d49083373875126a",
+                        "size":  3085,
+                        "permissions":  {
+                                            "http":  {
+                                                         "hosts":  [
+                                                                       "api.openai.com"
+                                                                   ],
+                                                         "methods":  [
+                                                                         "GET"
+                                                                     ]
+                                                     }
+                                        }
+                    },
+                    {
+                        "id":  "ai.openrouter-usage",
+                        "kind":  "declarative",
+                        "name":  "OpenRouter 用量",
+                        "summary":  "OpenRouter API Key 本月花费超过阈值时提醒（GET /api/v1/key）",
+                        "version":  "1.0.1",
+                        "apiVersion":  1,
+                        "minAppVersion":  "0.1.0",
+                        "zip":  "https://github.com/janycode/bubble-tool-marketplace/releases/download/ai.openrouter-usage-v1.0.1/ai.openrouter-usage-1.0.1.zip",
+                        "sha256":  "2096a6e93e4146da0da2509134c3df7dbbe6ed5ce0065f289f21676138c0b406",
+                        "size":  3426,
+                        "permissions":  {
+                                            "http":  {
+                                                         "hosts":  [
+                                                                       "openrouter.ai"
+                                                                   ],
+                                                         "methods":  [
+                                                                         "GET"
+                                                                     ]
+                                                     }
+                                        }
+                    },
+                    {
+                        "id":  "ai.siliconflow-balance",
+                        "kind":  "declarative",
+                        "name":  "硅基流动余额",
+                        "summary":  "硅基流动账户总余额低于阈值时提醒（GET /v1/user/info）",
+                        "version":  "1.0.0",
+                        "apiVersion":  1,
+                        "minAppVersion":  "0.1.0",
+                        "zip":  "https://github.com/janycode/bubble-tool-marketplace/releases/download/plugins-v1/ai.siliconflow-balance-1.0.0.zip",
+                        "sha256":  "cbb1b3a76c0bf37bfbf2b7faf6c83ad0fe60d1f4a3b9d22c0428a05d9c0e5672",
+                        "size":  2434,
+                        "permissions":  {
+                                            "http":  {
+                                                         "hosts":  [
+                                                                       "api.siliconflow.cn"
+                                                                   ],
+                                                         "methods":  [
+                                                                         "GET"
+                                                                     ]
+                                                     }
+                                        }
+                    },
+                    {
+                        "id":  "jenkins.monitor",
+                        "kind":  "quickjs",
+                        "name":  "Jenkins 构建监控",
+                        "summary":  "Jenkins 构建开始/结束、失败与 commit 提醒；Folder/MultiBranch 递归发现",
+                        "version":  "1.0.2",
+                        "apiVersion":  1,
+                        "minAppVersion":  "0.1.0",
+                        "zip":  "https://github.com/janycode/bubble-tool-marketplace/releases/download/jenkins.monitor-v1.0.2/jenkins.monitor-1.0.2.zip",
+                        "sha256":  "09dbcd3e278dc82a9fce65c494ffa0da6a9f17f64e5277adf19483e260cf1c03",
+                        "size":  12196,
+                        "permissions":  {
+                                            "http":  {
+                                                         "hosts":  [
+                                                                       "{{config.server}}"
+                                                                   ],
+                                                         "methods":  [
+                                                                         "GET"
+                                                                     ]
+                                                     }
+                                        },
+                        "category":  "middleware"
+                    },
+                    {
+                        "id":  "nacos.monitor",
+                        "kind":  "quickjs",
+                        "category":  "middleware",
+                        "name":  "Nacos 监控",
+                        "summary":  "Nacos 服务实例健康与上下线提醒（默认只读，可显式开启上下线操作）",
+                        "version":  "1.1.2",
+                        "apiVersion":  1,
+                        "minAppVersion":  "0.1.0",
+                        "zip":  "https://github.com/janycode/bubble-tool-marketplace/releases/download/nacos.monitor-v1.1.2/nacos.monitor-1.1.2.zip",
+                        "sha256":  "fbf5ba6360f39571675a7861171cc65018ad7dc6dcccb751be33e4cb6fbbe75b",
+                        "size":  11599,
+                        "permissions":  {
+                                            "http":  {
+                                                         "hosts":  [
+                                                                       "{{config.server}}"
+                                                                   ],
+                                                         "methods":  [
+                                                                         "GET",
+                                                                         "POST",
+                                                                         "PUT"
+                                                                     ]
+                                                     }
+                                        }
+                    },
+                    {
+                        "id":  "official.weather-open-meteo",
+                        "kind":  "declarative",
+                        "name":  "天气（Open-Meteo）",
+                        "summary":  "Open-Meteo 免 Key 天气：手动城市，天气现象变化与高低温阈值提醒",
+                        "version":  "1.0.1",
+                        "apiVersion":  1,
+                        "minAppVersion":  "0.1.0",
+                        "zip":  "https://github.com/janycode/bubble-tool-marketplace/releases/download/official.weather-open-meteo-v1.0.1/official.weather-open-meteo-1.0.1.zip",
+                        "sha256":  "e120c4a2e41f1dfac8f2630bba37411fc35f6606aed0e6b89399cd89702d3bee",
+                        "size":  3498,
+                        "permissions":  {
+                                            "http":  {
+                                                         "hosts":  [
+                                                                       "geocoding-api.open-meteo.com",
+                                                                       "api.open-meteo.com"
+                                                                   ],
+                                                         "methods":  [
+                                                                         "GET"
+                                                                     ]
+                                                     }
+                                        }
+                    },
+                    {
+                        "id":  "official.weather-open-meteo-auto",
+                        "kind":  "declarative",
+                        "name":  "天气（Open-Meteo · 自动定位）",
+                        "summary":  "Open-Meteo 免 Key 天气：ipwho.is 自动定位，天气现象变化与高低温阈值提醒",
+                        "version":  "1.0.0",
+                        "apiVersion":  1,
+                        "minAppVersion":  "0.1.0",
+                        "zip":  "https://github.com/janycode/bubble-tool-marketplace/releases/download/plugins-v1/official.weather-open-meteo-auto-1.0.0.zip",
+                        "sha256":  "66fafc3ed252de4fd0f12bbe96de331de5e414e9797c31f480331f9b0c5cd104",
+                        "size":  2289,
+                        "permissions":  {
+                                            "http":  {
+                                                         "hosts":  [
+                                                                       "ipwho.is",
+                                                                       "api.open-meteo.com"
+                                                                   ],
+                                                         "methods":  [
+                                                                         "GET"
+                                                                     ]
+                                                     }
+                                        }
+                    },
+                    {
+                        "id":  "official.weather-qweather",
+                        "kind":  "declarative",
+                        "name":  "天气（和风天气 · Key）",
+                        "summary":  "和风天气 Key 版：GeoAPI 城市解析、实时天气与气象预警",
+                        "version":  "1.0.1",
+                        "apiVersion":  1,
+                        "minAppVersion":  "0.1.0",
+                        "zip":  "https://github.com/janycode/bubble-tool-marketplace/releases/download/official.weather-qweather-v1.0.1/official.weather-qweather-1.0.1.zip",
+                        "sha256":  "bbf8e0ca18b401b17f7d3f47f6c685d0ceab46702c6cc984640f02af8187e389",
+                        "size":  3831,
+                        "permissions":  {
+                                            "http":  {
+                                                         "hosts":  [
+                                                                       "geoapi.qweather.com",
+                                                                       "devapi.qweather.com"
+                                                                   ],
+                                                         "methods":  [
+                                                                         "GET"
+                                                                     ]
+                                                     }
+                                        }
+                    },
+                    {
+                        "id":  "official.weather-qweather-auto",
+                        "kind":  "declarative",
+                        "name":  "天气（和风天气 · Key · 自动定位）",
+                        "summary":  "和风天气 Key 版 + ipwho.is 自动定位：实时天气与气象预警",
+                        "version":  "1.0.0",
+                        "apiVersion":  1,
+                        "minAppVersion":  "0.1.0",
+                        "zip":  "https://github.com/janycode/bubble-tool-marketplace/releases/download/plugins-v1/official.weather-qweather-auto-1.0.0.zip",
+                        "sha256":  "debc94e9c9703a98e36e71ff0bee9f5511e8abde6db7f0b47dbb680695441c57",
+                        "size":  2673,
+                        "permissions":  {
+                                            "http":  {
+                                                         "hosts":  [
+                                                                       "ipwho.is",
+                                                                       "devapi.qweather.com"
+                                                                   ],
+                                                         "methods":  [
+                                                                         "GET"
+                                                                     ]
+                                                     }
+                                        }
+                    },
+                    {
+                        "id":  "ai.codex-usage",
+                        "kind":  "declarative",
+                        "category":  "ai-balance",
+                        "name":  "Codex 用量",
+                        "summary":  "ChatGPT Codex 订阅额度使用率超阈值时紧急提醒（GET /backend-api/wham/usage）",
+                        "version":  "1.0.0",
+                        "apiVersion":  1,
+                        "minAppVersion":  "0.1.0",
+                        "zip":  "https://github.com/janycode/bubble-tool-marketplace/releases/download/ai.codex-usage-v1.0.0/ai.codex-usage-1.0.0.zip",
+                        "sha256":  "dae90f372f43206186bcbc9c821a6476a76fe73ece47566a7635f267f8913f39",
+                        "size":  2699,
+                        "permissions":  {
+                                            "http":  {
+                                                         "hosts":  [
+                                                                       "chatgpt.com"
+                                                                   ],
+                                                         "methods":  [
+                                                                         "GET"
+                                                                     ]
+                                                     }
+                                        }
+                    },
+                    {
+                        "id":  "ai.doubao-quota",
+                        "kind":  "declarative",
+                        "category":  "ai-balance",
+                        "name":  "豆包额度",
+                        "summary":  "豆包会员额度使用率超阈值时紧急提醒（POST 会员额度汇总）",
+                        "version":  "1.0.0",
+                        "apiVersion":  1,
+                        "minAppVersion":  "0.1.0",
+                        "zip":  "https://github.com/janycode/bubble-tool-marketplace/releases/download/ai.doubao-quota-v1.0.0/ai.doubao-quota-1.0.0.zip",
+                        "sha256":  "0114ddd500583f9ccceee7d871b932cb1d97c3b4b866c1bdf5040306bdfbc1a4",
+                        "size":  2638,
+                        "permissions":  {
+                                            "http":  {
+                                                         "hosts":  [
+                                                                       "www.doubao.com"
+                                                                   ],
+                                                         "methods":  [
+                                                                         "POST"
+                                                                     ]
+                                                     }
+                                        }
+                    },
+                    {
+                        "id":  "ai.glm-quota",
+                        "kind":  "declarative",
+                        "category":  "ai-balance",
+                        "name":  "GLM 额度",
+                        "summary":  "智谱 GLM Coding Plan 额度使用率超阈值时紧急提醒（GET /api/monitor/usage/quota/limit）",
+                        "version":  "1.0.0",
+                        "apiVersion":  1,
+                        "minAppVersion":  "0.1.0",
+                        "zip":  "https://github.com/janycode/bubble-tool-marketplace/releases/download/ai.glm-quota-v1.0.0/ai.glm-quota-1.0.0.zip",
+                        "sha256":  "f75a408ba239b9391ff744046ed9dd0e894d6c521d5e070f0b7665e5bd551d56",
+                        "size":  2808,
+                        "permissions":  {
+                                            "http":  {
+                                                         "hosts":  [
+                                                                       "open.bigmodel.cn"
+                                                                   ],
+                                                         "methods":  [
+                                                                         "GET"
+                                                                     ]
+                                                     }
+                                        }
+                    },
+                    {
+                        "id":  "ai.workbuddy-quota",
+                        "kind":  "declarative",
+                        "category":  "ai-balance",
+                        "name":  "WorkBuddy 额度",
+                        "summary":  "WorkBuddy 资源包剩余容量低于阈值时紧急提醒（POST get-user-resource-summary）",
+                        "version":  "1.0.0",
+                        "apiVersion":  1,
+                        "minAppVersion":  "0.1.0",
+                        "zip":  "https://github.com/janycode/bubble-tool-marketplace/releases/download/ai.workbuddy-quota-v1.0.0/ai.workbuddy-quota-1.0.0.zip",
+                        "sha256":  "6b0f91d2dddcbf54ebfee8b0b565ccd81b139b6665abda27d877a7d186e0d9b7",
+                        "size":  2992,
+                        "permissions":  {
+                                            "http":  {
+                                                         "hosts":  [
+                                                                       "www.codebuddy.cn"
+                                                                   ],
+                                                         "methods":  [
+                                                                         "POST"
+                                                                     ]
+                                                     }
+                                        }
+                    }
+                ]
 }
