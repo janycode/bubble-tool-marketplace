@@ -117,12 +117,12 @@
                         "kind":  "quickjs",
                         "name":  "Jenkins 构建监控",
                         "summary":  "Jenkins 构建开始/结束、失败与 commit 提醒；Folder/MultiBranch 递归发现，支持快捷触发与中止构建",
-                        "version":  "1.1.0",
+                        "version":  "1.2.0",
                         "apiVersion":  1,
                         "minAppVersion":  "0.1.0",
-                        "zip":  "https://github.com/janycode/bubble-tool-marketplace/releases/download/jenkins.monitor-v1.1.0/jenkins.monitor-1.1.0.zip",
-                        "sha256":  "946bba411177bca5650aee22fef0f054bba5bf2210ebc996464e984fc1252176",
-                        "size":  14816,
+                        "zip":  "https://github.com/janycode/bubble-tool-marketplace/releases/download/jenkins.monitor-v1.2.0/jenkins.monitor-1.2.0.zip",
+                        "sha256":  "6d96c1a2dc40ac726c293c0d54e48b37bbd62fb7ed36f62ae8a0126ac74471fa",
+                        "size":  14836,
                         "permissions":  {
                                             "http":  {
                                                          "hosts":  [
